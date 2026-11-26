@@ -411,16 +411,27 @@ frutas1.splice(1,2); vc escolhe os elementos que serão deletados a partir do pr
 frutas1.sort(); // coloca os elementos em ordem alfabética
 console.log(frutas1);
 
+function exibirmsg(){
+        alert("Olá,manos!");
+        document.body.style.backgroundColor="yellow";
+    }
+function corinicial (){
+        document.getElementById("caixa").style.backgroundColor="red";
+    }
+function corfinal (){
+        document.getElementById("caixa").style.backgroundColor="white";
+    }
 
+function mostrarTexto() {
+    let p = document.getElementById("mensagem");
+    p.append('o mouse moveu ');
+}
+function limpaTexto(){
+    document.getElementById("campoTexto")
+    .value = "";
+}
+function mostrarTexto2(){
+    let nome = document.getElementById("nome").value;
+    document.getElementById("mensagem").innerText = "Nome digitado: " + nome;
 
-
-
-
-
-
-
-
-
-
-
-
+}

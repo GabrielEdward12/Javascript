@@ -7,12 +7,31 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Minha primeira atividade em JS</h1>
-    <p id = "texto" ></p>
-    <p id = "frase1" href=""></p>
-    <p id = "frase2" href=""></p>
-    <script src="script.js">
-      
-    </script>
+    <button  ondblclick= "exibirmsg()">Clique aqui</button>
+    <script src="script.js"></script>
+
+    <p id="caixa" 
+    onmouseover="corinicial();" 
+    onmouseout="corfinal();">
+    Passe o mouse sobre este texto
+    </p>
+
+    <div id="caixa1" style="width: 200px; margin: auto auto ; height: auto;background-color: antiquewhite;" onmousemove="mostrarTexto()">
+     Mova o mouse aqui! 
+
+    </div>
+        <p id="mensagem"></p>
+        <input onfocus="limpaTexto()" id="campoTexto" 
+        style="padding: 80px;"
+        placeholder="Digite alguma coisa"
+        value="Já vem com texto">
+        
+        <br>
+
+        <input type="text" id="nome"
+        onchange="mostrarTexto2()"
+        placeholder="Digite seu nome">
+        <p id="mensagem"></p>
+
 </body>
 </html>
