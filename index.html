@@ -6,10 +6,17 @@
     <title>JavaScript</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body onresize="mostrarmsg()">
+    <h1>Aprendendo Javascript</h1>
+    <h2>Evento onload</h2>
+    <p id="msg"></p>
+
+<script src="script.js"></script>
+<!--     <h2>Evento Ondblclick</h2>
     <button  ondblclick= "exibirmsg()">Clique aqui</button>
     <script src="script.js"></script>
 
+    <h2>Evento Onmouseover e out</h2>
     <p id="caixa" 
     onmouseover="corinicial();" 
     onmouseout="corfinal();">
@@ -20,18 +27,47 @@
      Mova o mouse aqui! 
 
     </div>
+
+        <h2>Evento Onfocus</h2>
         <p id="mensagem"></p>
         <input onfocus="limpaTexto()" id="campoTexto" 
         style="padding: 80px;"
         placeholder="Digite alguma coisa"
         value="Já vem com texto">
         
-        <br>
+        <br><br>
+        <h2>Evento Onchange</h2>
 
         <input type="text" id="nome"
         onchange="mostrarTexto2()"
         placeholder="Digite seu nome">
         <p id="mensagem"></p>
+
+        <br><br>
+        
+         
+        <select onchange="alert('Você selecionou uma opção!')">
+            <option>Selecione</option>
+            <option>informática</option>
+            <option>Programação</option>
+            <option>Redes</option>
+        </select>
+
+        <br><br>
+        <h2>Evento onblur</h2>
+
+        <input type="text" 
+        onblur="alterarCor()"
+        id="nome1"
+        style="padding: 80px;">
+
+        <h2>Evento Onkeypress</h2>
+        <input type="text" 
+        onkeypress="mostrarTecla()">
+        <p id="msg"></p>
+ -->
+
+
 
 </body>
 </html>
